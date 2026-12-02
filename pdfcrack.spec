@@ -1,7 +1,7 @@
 Summary:	A Password Recovery Tool for PDF-files
 Name:		pdfcrack
 Version:	0.11
-Release:	3
+Release:	4
 License:	GPL
 Group:		File tools
 URL:		https://pdfcrack.sourceforge.net/
